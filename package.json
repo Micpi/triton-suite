@@ -1,0 +1,9 @@
+{
+  "name": "triton-suite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Suite de cartes Lovelace Triton (sombre bleute, noir & bleu) pour Home Assistant.",
+  "scripts": {
+    "build": "echo 'Aucun build necessaire : modules ES natifs charges directement par HACS/HA.'"
+  }
+}

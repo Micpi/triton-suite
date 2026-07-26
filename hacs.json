@@ -1,0 +1,8 @@
+{
+  "name": "Triton Cards",
+  "content_in_root": true,
+  "filename": "triton-suite.js",
+  "render_readme": true,
+  "version": "0.1.0",
+  "homeassistant": "2024.1.0"
+}
