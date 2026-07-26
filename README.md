@@ -54,3 +54,12 @@ type: custom:triton-climate-card
 entity: climate.salon
 name: Salon
 ```
+
+## 🛠️ `triton-suite.js` est un bundle genere
+
+HACS ne telecharge que le fichier designe par `filename` dans `hacs.json` —
+pas le reste du depot. `triton-suite.js` est donc un **bundle auto-genere**
+qui inline `triton-core.js` et chaque `triton-*-card.js` dans un seul
+fichier. Les fichiers source restent la reference a editer ; regenerer le
+bundle depuis le workspace source avec
+`node scripts/bundle_lovelace_suite.js triton <liste des cartes>`.
